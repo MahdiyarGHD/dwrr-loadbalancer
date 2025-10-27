@@ -1,0 +1,7 @@
+@DWRR_HostAddress = http://localhost:5001
+
+
+GET {{DWRR_HostAddress}}/say-hi/
+Accept: application/json
+
+###

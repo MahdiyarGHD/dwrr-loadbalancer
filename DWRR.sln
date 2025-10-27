@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DWRR", "DWRR\DWRR.csproj", "{BFF16B45-0CF4-43D1-8D6C-3FF55DBF911D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleService", "SampleService\SampleService.csproj", "{378FF6B1-46CE-4D6E-8041-5CCC21C4C453}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DWRR.Tests", "DWRR.Tests\DWRR.Tests.csproj", "{217ABACD-7267-4CE0-8C17-9100651C000F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BFF16B45-0CF4-43D1-8D6C-3FF55DBF911D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFF16B45-0CF4-43D1-8D6C-3FF55DBF911D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFF16B45-0CF4-43D1-8D6C-3FF55DBF911D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFF16B45-0CF4-43D1-8D6C-3FF55DBF911D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{378FF6B1-46CE-4D6E-8041-5CCC21C4C453}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{378FF6B1-46CE-4D6E-8041-5CCC21C4C453}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{378FF6B1-46CE-4D6E-8041-5CCC21C4C453}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{378FF6B1-46CE-4D6E-8041-5CCC21C4C453}.Release|Any CPU.Build.0 = Release|Any CPU
+		{217ABACD-7267-4CE0-8C17-9100651C000F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{217ABACD-7267-4CE0-8C17-9100651C000F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{217ABACD-7267-4CE0-8C17-9100651C000F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{217ABACD-7267-4CE0-8C17-9100651C000F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
